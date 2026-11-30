@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✧ Mikala Romero's Portfolio ✧</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🌸</text></svg>">
+</head>
+<body>
+  <!-- ═══════ SPARKLE CURSOR CANVAS ═══════ -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- ═══════ SCROLL TO TOP ═══════ -->
+  <button id="back-to-top" title="Back to top!">▲ TOP</button>
+
+  <!-- ═══════ HEADER / WELCOME BANNER ═══════ -->
+  <header id="home">
+    <div class="marquee-bar">
+      <span class="marquee-text">✧･ﾟ: ✧･ﾟ: WELCOME TO MY PORTFOLIO :･ﾟ✧:･ﾟ✧ &nbsp;&nbsp;&nbsp; ✧･ﾟ: ✧･ﾟ: WELCOME TO MY PORTFOLIO :･ﾟ✧:･ﾟ✧</span>
+    </div>
+
+    <div class="header-content">
+      <div class="decorative-flowers top-left" aria-hidden="true">
+        <span class="px" data-sprite="flower" data-scale="3"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="3"></span>
+      </div>
+      <div class="decorative-flowers top-right" aria-hidden="true">
+        <span class="px" data-sprite="flower-lav" data-scale="3"></span>
+        <span class="px" data-sprite="flower" data-scale="3"></span>
+      </div>
+
+      <div class="sparkle-cluster" aria-hidden="true">
+        <span class="px" data-sprite="sparkle" data-scale="3"></span>
+        <span class="px" data-sprite="star" data-scale="3"></span>
+        <span class="px" data-sprite="butterfly" data-scale="3"></span>
+        <span class="px" data-sprite="smiley" data-scale="3"></span>
+        <span class="px" data-sprite="butterfly-lav" data-scale="3"></span>
+        <span class="px" data-sprite="star-pink" data-scale="3"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="3"></span>
+      </div>
+
+      <h1 class="site-title">
+        <span class="title-deco">～✿</span>
+        MIKALA'S CORNER!
+        <span class="title-deco">✿～</span>
+      </h1>
+
+      <p class="site-subtitle">A little corner of the internet, just for you ♡</p>
+
+      <div class="welcome-box">
+        <div class="welcome-box-title">
+          <span class="pixel-flower">✿</span> Welcome, friend! <span class="pixel-flower">✿</span>
+        </div>
+        <p>
+          Hi there! I'm <strong>Mikala</strong>, and you've found my little space on the internet!
+          Pull up a chair, grab a snack, and take a look around. I've got projects, art, and all sorts of fun stuff to share.
+          This page is always growing, so come back soon! ✨
+        </p>
+        <div class="welcome-illustration" aria-hidden="true">
+          <span class="px" data-sprite="butterfly-blue" data-scale="3"></span>
+          <span class="px" data-sprite="heart" data-scale="3"></span>
+          <span class="px" data-sprite="smiley" data-scale="4"></span>
+          <span class="px" data-sprite="heart" data-scale="3"></span>
+          <span class="px" data-sprite="butterfly" data-scale="3"></span>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════ NAVIGATION BAR ═══════ -->
+  <nav id="main-nav">
+    <div class="nav-container">
+      <a href="#home" class="nav-btn">🏠 Home</a>
+      <a href="#about" class="nav-btn">💖 About Me</a>
+      <a href="#projects" class="nav-btn">💻 My Projects</a>
+      <a href="#creative" class="nav-btn">🎨 Creative Corner</a>
+      <a href="#construction" class="nav-btn">🚧 Under Construction</a>
+      <a href="#resume" class="nav-btn">📄 My Resume</a>
+      <a href="#contact" class="nav-btn">📧 Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══════ MOBILE NAV TOGGLE ═══════ -->
+  <button id="mobile-nav-toggle" aria-label="Toggle navigation">☰ Menu</button>
+
+  <!-- ═══════ MAIN CONTENT WRAPPER ═══════ -->
+  <main class="content-wrapper">
+
+    <!-- ═══════ ABOUT ME ═══════ -->
+    <section id="about" class="content-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="smiley" data-scale="3"></span>
+        <h2>About Me!</h2>
+        <span class="header-deco px" data-sprite="smiley" data-scale="3"></span>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-photo-frame">
+          <div class="photo-placeholder">
+            <span class="photo-sticker px" data-sprite="smiley" data-scale="3" aria-hidden="true"></span>
+            <span class="photo-sticker-2 px" data-sprite="butterfly-blue" data-scale="2.5" aria-hidden="true"></span>
+            <span class="photo-icon">📷</span>
+            <p>[ your photo here! ]</p>
+          </div>
+          <p class="photo-caption">～ that's me! ～</p>
+        </div>
+
+        <div class="about-text">
+          <p class="greeting-text">Hiii, I'm Mikala! ☆ﾟ.*･｡ﾟ</p>
+          <p>
+            I'm an <strong>Information Science</strong> student (and soon-to-be <strong>Immersive Media Design</strong> student — entering the program this spring!!) who is completely fascinated by the places where technology and creativity collide.
+          </p>
+          <p>
+            I'm super passionate about <strong>game development</strong>, <strong>creative technology</strong>, <strong>interactive media</strong>, and <strong>user experience design</strong>. Whether I'm building a 2D platformer, wiring up LEDs, or designing an interface, I'm happiest when I'm making something that people can play with, explore, or experience.
+          </p>
+          <p>
+            When I'm not coding or creating, you can probably find me doodling, playing games, or finding new corners of the internet to explore. ♡
+          </p>
+          <p class="about-cta">
+            Thanks for stopping by my little homepage — I hope you enjoy looking around! 🌸
+          </p>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ MY PROJECTS ═══════ -->
+    <section id="projects" class="content-panel lavender-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="computer" data-scale="3"></span>
+        <h2>My Projects!</h2>
+        <span class="header-deco px" data-sprite="computer" data-scale="3"></span>
+      </div>
+      <p class="section-intro">Here's some of the stuff I've been working on! Click to explore~ ✧</p>
+
+      <div class="project-grid">
+        <!-- Project 1: Rhythm Run -->
+        <div class="project-card">
+          <div class="project-thumbnail">
+            <span class="thumb-icon">🎮</span>
+            <p>[ project screenshot ]</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">✿ Rhythm Run</h3>
+            <p class="project-desc">
+              A groovy 2D music-inspired platformer where gameplay and rhythm collide! Run, jump, and dash to the beat through vibrant levels. Built with love and lots of playtesting.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Unity</span>
+              <span class="tag">C#</span>
+              <span class="tag">Game Design</span>
+            </div>
+            <a href="#" class="explore-link">➜ Explore Project</a>
+          </div>
+        </div>
+
+        <!-- Project 2: Pomodoro Timer -->
+        <div class="project-card">
+          <div class="project-card-new">NEW!</div>
+          <div class="project-thumbnail">
+            <span class="thumb-icon">⏰</span>
+            <p>[ project screenshot ]</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">✿ Pomodoro Timer</h3>
+            <p class="project-desc">
+              A cute and functional productivity website with a working timer and motivational quotes to keep you going. Because studying should feel nice, too!
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">UX</span>
+            </div>
+            <a href="#" class="explore-link">➜ Explore Project</a>
+          </div>
+        </div>
+
+        <!-- Project 3: Custom LED Sign -->
+        <div class="project-card">
+          <div class="project-thumbnail">
+            <span class="thumb-icon">💡</span>
+            <p>[ project photo ]</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">✿ Custom LED Sign</h3>
+            <p class="project-desc">
+              A physical computing project blending programming, electronics, and fabrication into a glowing, programmable LED sign. Hardware meets creativity!
+            </p>
+            <div class="project-tags">
+              <span class="tag">Arduino</span>
+              <span class="tag">Electronics</span>
+              <span class="tag">Fabrication</span>
+            </div>
+            <a href="#" class="explore-link">➜ Explore Project</a>
+          </div>
+        </div>
+
+        <!-- Project 4: Burger Master Chef -->
+        <div class="project-card">
+          <div class="project-card-new">NEW!</div>
+          <div class="project-thumbnail">
+            <span class="thumb-icon">🍔</span>
+            <p>[ project screenshot ]</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">✿ Burger Master Chef</h3>
+            <p class="project-desc">
+              A fun Java game where you stack burgers, serve customers, and try not to burn anything! Built to practice object-oriented programming and interactive game logic.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Game Logic</span>
+            </div>
+            <a href="#" class="explore-link">➜ Explore Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ CREATIVE CORNER ═══════ -->
+    <section id="creative" class="content-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="butterfly" data-scale="3"></span>
+        <h2>Creative Corner!</h2>
+        <span class="header-deco px" data-sprite="butterfly" data-scale="3"></span>
+      </div>
+      <p class="section-intro">My scrapbook of doodles, illustrations, and visual experiments~ 🖍️</p>
+
+      <div class="scrapbook-gallery">
+        <div class="scrapbook-item frame-tape">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 1 ]</p>
+          </div>
+          <p class="scrapbook-caption">digital doodle ✿</p>
+        </div>
+        <div class="scrapbook-item frame-polaroid">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 2 ]</p>
+          </div>
+          <p class="scrapbook-caption">color study 🌈</p>
+        </div>
+        <div class="scrapbook-item frame-stamp">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 3 ]</p>
+          </div>
+          <p class="scrapbook-caption">character sketch 🌟</p>
+        </div>
+        <div class="scrapbook-item frame-tape">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 4 ]</p>
+          </div>
+          <p class="scrapbook-caption">visual experiment ✨</p>
+        </div>
+        <div class="scrapbook-item frame-polaroid">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 5 ]</p>
+          </div>
+          <p class="scrapbook-caption">illustration 🦋</p>
+        </div>
+        <div class="scrapbook-item frame-stamp">
+          <div class="gallery-placeholder">
+            <span>🖼️</span>
+            <p>[ artwork 6 ]</p>
+          </div>
+          <p class="scrapbook-caption">pixel art 🌸</p>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ MY TOOLBOX ═══════ -->
+    <section id="toolbox" class="content-panel lavender-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="star" data-scale="3"></span>
+        <h2>My Toolbox!</h2>
+        <span class="header-deco px" data-sprite="star" data-scale="3"></span>
+      </div>
+      <p class="section-intro">The tools and technologies I work with~ ⚙️</p>
+
+      <div class="toolbox-badges">
+        <div class="badge" data-tool="java">
+          <span class="badge-icon">☕</span>
+          <span class="badge-label">Java</span>
+        </div>
+        <div class="badge" data-tool="csharp">
+          <span class="badge-icon">🎯</span>
+          <span class="badge-label">C#</span>
+        </div>
+        <div class="badge" data-tool="unity">
+          <span class="badge-icon">🎮</span>
+          <span class="badge-label">Unity</span>
+        </div>
+        <div class="badge" data-tool="html">
+          <span class="badge-icon">📄</span>
+          <span class="badge-label">HTML</span>
+        </div>
+        <div class="badge" data-tool="css">
+          <span class="badge-icon">🎨</span>
+          <span class="badge-label">CSS</span>
+        </div>
+        <div class="badge" data-tool="javascript">
+          <span class="badge-icon">⚡</span>
+          <span class="badge-label">JavaScript</span>
+        </div>
+        <div class="badge" data-tool="arduino">
+          <span class="badge-icon">🔌</span>
+          <span class="badge-label">Arduino</span>
+        </div>
+        <div class="badge" data-tool="git">
+          <span class="badge-icon">🌿</span>
+          <span class="badge-label">Git</span>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ UNDER CONSTRUCTION ═══════ -->
+    <section id="construction" class="content-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="barrier" data-scale="3"></span>
+        <h2>Under Construction!</h2>
+        <span class="header-deco px" data-sprite="barrier" data-scale="3"></span>
+      </div>
+
+      <div class="construction-zone">
+        <div class="construction-graphic" aria-hidden="true">
+          <div class="construction-sprites">
+            <span class="px" data-sprite="barrier" data-scale="4"></span>
+            <span class="px" data-sprite="computer" data-scale="4"></span>
+            <span class="px" data-sprite="barrier" data-scale="4"></span>
+          </div>
+          <div class="construction-sign">UNDER CONSTRUCTION</div>
+          <div class="construction-stripes"></div>
+        </div>
+        <p class="construction-text">
+          This section is currently under construction! 🔨<br>
+          I'm always working on new experiments and ideas.<br>
+          Check back soon for updates!
+        </p>
+        <div class="construction-details">
+          <p>Coming soon:</p>
+          <ul>
+            <li>✦ Interactive experiments</li>
+            <li>✦ Game jam entries</li>
+            <li>✦ Tutorial write-ups</li>
+            <li>✦ More creative projects!</li>
+          </ul>
+        </div>
+        <div class="hard-hat-row" aria-hidden="true">
+          <span class="px" data-sprite="barrier" data-scale="2"></span>
+          <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+          <span class="px" data-sprite="barrier" data-scale="2"></span>
+          <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+          <span class="px" data-sprite="barrier" data-scale="2"></span>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ RESUME ═══════ -->
+    <section id="resume" class="content-panel lavender-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="heart" data-scale="3"></span>
+        <h2>My Resume!</h2>
+        <span class="header-deco px" data-sprite="heart" data-scale="3"></span>
+      </div>
+
+      <div class="resume-box">
+        <p>Want to see the professional side? Check out my resume! ✧</p>
+        <a href="#" class="resume-button" target="_blank" rel="noopener noreferrer">
+          📎 View My Resume (PDF)
+        </a>
+        <p class="resume-note">
+          <em>(opens in a new tab!)</em>
+        </p>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════ CONTACT / GUESTBOOK ═══════ -->
+    <section id="contact" class="content-panel">
+      <div class="section-header">
+        <span class="header-deco px" data-sprite="envelope" data-scale="3"></span>
+        <h2>Sign My Guestbook!</h2>
+        <span class="header-deco px" data-sprite="envelope" data-scale="3"></span>
+      </div>
+      <p class="section-intro">Want to get in touch? Drop me a line! I'd love to hear from you~ 💌</p>
+
+      <div class="guestbook-layout">
+        <div class="guestbook-form-wrapper">
+          <div class="guestbook-title">
+            <span>📝</span> Leave a Message! <span>📝</span>
+          </div>
+          <div class="guestbook-status guestbook-success" data-fs-success role="status"></div>
+          <div class="guestbook-status guestbook-error" data-fs-error role="alert"></div>
+
+          <form id="guestbook-form">
+            <input type="hidden" name="_subject" value="💌 New guestbook message from your portfolio!">
+            <!-- Honeypot field to catch spam bots (hidden from humans) -->
+            <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-group">
+              <label for="guest-name">Your Name:</label>
+              <input type="text" id="guest-name" name="name" placeholder="What should I call you?" required data-fs-field>
+              <span class="field-error" data-fs-error="name"></span>
+            </div>
+            <div class="form-group">
+              <label for="guest-email">Your Email:</label>
+              <input type="email" id="guest-email" name="email" placeholder="your@email.com" required data-fs-field>
+              <span class="field-error" data-fs-error="email"></span>
+            </div>
+            <div class="form-group">
+              <label for="guest-message">Your Message:</label>
+              <textarea id="guest-message" name="message" rows="4" placeholder="Say hi! Leave a note! Tell me your favorite emoji!" required data-fs-field></textarea>
+              <span class="field-error" data-fs-error="message"></span>
+            </div>
+            <button type="submit" class="guestbook-submit" data-fs-submit-btn>✉ Sign the Guestbook!</button>
+          </form>
+        </div>
+
+        <div class="contact-links-box">
+          <div class="guestbook-title">
+            <span>🔗</span> Find Me Online! <span>🔗</span>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:mikalaromero4933@gmail.com" class="contact-link">
+              <span class="contact-icon">📧</span>
+              <span>Email Me!</span>
+            </a>
+            <a href="https://github.com/mikalaromero" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-icon">🐙</span>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/mikala-romero-a73522366/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-icon">💼</span>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="decorative-divider">
+        <span class="px-divider-line"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="star" data-scale="2"></span>
+        <span class="px" data-sprite="heart" data-scale="2"></span>
+        <span class="px" data-sprite="sparkle-gold" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px-divider-line"></span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-smiley" aria-hidden="true">
+        <span class="px" data-sprite="butterfly-lav" data-scale="3"></span>
+        <span class="px" data-sprite="smiley" data-scale="4"></span>
+        <span class="px" data-sprite="butterfly" data-scale="3"></span>
+      </div>
+      <div class="footer-thanks">Thanks for visiting my portfolio! ♡</div>
+      <p class="footer-nice-day">~ have a super nice day ~</p>
+
+      <div class="visitor-counter">
+        <span class="counter-label">Visitors:</span>
+        <span class="counter-digits">
+          <span class="digit">0</span><span class="digit">0</span><span class="digit">0</span><span class="digit">0</span><span class="digit">0</span>
+        </span>
+      </div>
+
+      <p class="footer-updated">Last updated: November 2026</p>
+
+      <div class="footer-links">
+        <a href="#home" class="footer-top-link">▲ Back to Top ▲</a>
+      </div>
+
+      <div class="footer-flowers" aria-hidden="true">
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+        <span class="px" data-sprite="flower-lav" data-scale="2"></span>
+        <span class="px" data-sprite="flower" data-scale="2"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Formspree guestbook integration -->
+  <script>
+    window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+    formspree('initForm', { formElement: '#guestbook-form', formId: 'xjywqbya' });
+  </script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  <script src="sprites.js"></script>
+  <script src="script.js"></script>
+
+  <!-- GoatCounter visitor analytics -->
+  <script data-goatcounter="https://portfolioviewcnt.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
