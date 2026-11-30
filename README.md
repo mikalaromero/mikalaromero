@@ -72,7 +72,7 @@ and interactive game mechanics.
 
 Visit my portfolio:
 
-**[Mikala's Portfolio](mikalaromero/mikalaromero.github.io)**
+**[Mikala's Portfolio](https://mikalaromero.github.io/mikalaromero/)**
 
 ##Connect With Me
 
