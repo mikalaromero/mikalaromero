@@ -2,7 +2,7 @@
 <div align="center">
 
 # Mikala's Corner
-### ✧･ﾟ: *✧･ﾟ:* A little corner of the internet, just for you ♡ *:･ﾟ✧*:･ﾟ
+### ✧･ﾟ: *✧･ﾟ:* A little corner of the internet, all about me ♡ *:･ﾟ✧*:･ﾟ
 
 <br/>
 
