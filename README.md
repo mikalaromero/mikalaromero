@@ -4,10 +4,6 @@
 # Mikala's Corner
 ### ✧･ﾟ: *✧･ﾟ:* A little corner of the internet, just for you ♡ *:･ﾟ✧*:･ﾟ
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-ffb6d9?style=flat-square" />
-<img src="https://img.shields.io/badge/MADE_WITH-LOVE-cc99dd?style=flat-square" />
-<img src="https://img.shields.io/badge/EST-2026-bb99dd?style=flat-square" />
-
 <br/>
 
 **Welcome to my little corner of the internet!**
@@ -70,27 +66,7 @@ and interactive game mechanics.
 - Creative gallery
 - Navigation and contact information
 - Responsive layout
-- Whimsy!!
 
-## 🚀 Getting Started
-
-Want to explore the website locally?
-
-**1. Clone the repository**
-
-```bash
-git clone [https://github.com/mikalaromero/mikalaromero.git]
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd mikalaromero
-```
-
-**3. Open the website**
-
-Open `index.html` in your browser.
 
 ## Live Website
 
