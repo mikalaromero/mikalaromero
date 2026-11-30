@@ -589,6 +589,14 @@ header {
   margin-bottom: 8px;
 }
 
+.project-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* fills the box, crops the edges instead of stretching */
+  object-position: top;   /* keeps the top of a screenshot visible; change to center if you prefer */
+  display: block;
+}
+
 .project-info {
   padding: 15px;
 }
