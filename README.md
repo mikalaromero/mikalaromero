@@ -1,70 +1,113 @@
-## Hi there 👋
 
-<!--
-# 
-Welcome to **Mikala's Corner**, my personal creative developer portfolio inspired by the nostalgic aesthetics of 1990s GeoCities homepages and early internet culture!
+<div align="center">
 
-This project celebrates creativity, technology, and self-expression. It showcases my projects, experiments, artwork, and journey as a developer.
+# Mikala's Corner
+### ✧･ﾟ: *✧･ﾟ:* A little corner of the internet, just for you ♡ *:･ﾟ✧*:･ﾟ
 
-## ✿ About the Project
+<img src="https://img.shields.io/badge/STATUS-ONLINE-ffb6d9?style=flat-square" />
+<img src="https://img.shields.io/badge/MADE_WITH-LOVE-cc99dd?style=flat-square" />
+<img src="https://img.shields.io/badge/EST-2026-bb99dd?style=flat-square" />
 
-Mikala's Corner is a personal portfolio website designed with the charm of the early internet while showcasing my interests in:
+<br/>
 
-- Game development
-- Software and web development
-- Creative technology and digital design
-- Interactive experiences and immersive media
+**Welcome to my little corner of the internet!**
 
-I wanted to create something that felt less like a traditional professional portfolio and more like visiting someone's personal corner of the internet.
+A personal portfolio inspired by the nostalgic charm of
+1990s GeoCities homepages and early internet culture.
+
+[Visit My Website](YOUR-GITHUB-PAGES-URL) ·
+
+</div>
+
+---
+
+## About
+
+Hi! I'm Mikala, an Information Science student with a passion
+for game development, creative technology, and interactive experiences.
+
+I created this website as a way to showcase my projects,
+creative experiments, and journey as a developer.
+
+Inspired by the personal websites of the 90s, my
+brings together nostalgic web aesthetics and modern web development.
+
+I believe technology should be functional, expressive, and fun!
 
 ## Built With
-- HTML5
-- CSS3
-- JavaScript
 
-## Features
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactive functionality |
+| Git & GitHub | Version control and hosting |
 
-- Retro-inspired GeoCities aesthetic
-- Pixel-art decorations and nostalgic visual elements
-- Responsive navigation
-- Personal introduction and about section
-- Project showcase
+## Featured Projects
+
+A little collection of things I've built!
+
+### Rhythm Run
+A collaborative 2D music-inspired platformer developed with Unity and C#.
+
+### Pomodoro Timer
+An interactive productivity website featuring a Pomodoro timer
+and motivational quotes.
+
+### Custom LED Sign
+A physical computing project combining electronics,
+programming, and creative fabrication.
+
+### Burger Master Chef
+A collaborative Java game exploring object-oriented programming
+and interactive game mechanics.
+
+## Website Features
+
+- Nostalgic 90s GeoCities-inspired design
+- Pixel-art decorations and retro graphics
+- Personal introduction and project showcase
 - Creative gallery
-- Resume and contact links
+- Navigation and contact information
+- Responsive layout
+- Whimsy!!
 
-##Featured Projects
+## 🚀 Getting Started
 
-Some of the projects showcased on this website include:
-| Project | Description | Technologies |
-|---|---|---|
-| Rhythm Run | 2D music-inspired platformer | Unity, C# |
-| Pomodoro Timer | Productivity website with motivational quotes | HTML, CSS, JavaScript |
-| Custom LED Sign | Physical computing and fabrication project | Arduino |
-| Burger Master Chef | Collaborative cooking game project | Java |
+Want to explore the website locally?
 
-## 🚀 Running Locally
-1. Clone this repository:
+**1. Clone the repository**
 
-   ```bash
-   git clone https://github.com/mikalaromero/mikalaromero.git
-   ```
+```bash
+git clone [https://github.com/mikalaromero/mikalaromero.git]
+```
 
-2. Navigate to the project directory:
+**2. Navigate to the project folder**
 
-   ```bash
-   cd mikalaromero
-   ```
+```bash
+cd mikalaromero
+```
 
-3. Open `index.html` in your browser.
+**3. Open the website**
+
+Open `index.html` in your browser.
 
 ## Live Website
 
-Visit the website: [Mikala's Portfolio](https://mikalaromero.github.io/)
+Visit my portfolio:
 
-## Connect With Me
-- LinkedIn: [(https://www.linkedin.com/in/mikala-romero-a73522366/)]
-- Portfolio: [(https://mikalaromero.github.io/)]
+**[Mikala's Portfolio](mikalaromero/mikalaromero.github.io)**
+
+##Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/mikala-romero-a73522366/
 
 ---
-*Thanks for visiting my corner of the internet!*
--->
+
+<div align="center">
+
+### ♡ Thanks for visiting my corner of the internet! ♡
+
+Made with whimsy and joy (and a little bit of HTML)
+
+</div>
