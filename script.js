@@ -210,6 +210,51 @@ document.addEventListener('DOMContentLoaded', () => {
     counterObserver.observe(counter);
   }
 
+  /* ─── GALLERY LIGHTBOX ─── */
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxCaption = document.getElementById('lightbox-caption');
+
+function openLightbox(img) {
+  const caption = img.closest('.scrapbook-item')
+    ?.querySelector('.scrapbook-caption')?.textContent || '';
+  lightboxImg.src = img.src;
+  lightboxImg.alt = img.alt || caption;
+  lightboxCaption.textContent = caption;
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.gallery-placeholder img').forEach(img => {
+  img.tabIndex = 0;                       // lets keyboard users focus it
+  img.setAttribute('role', 'button');
+  img.addEventListener('click', () => openLightbox(img));
+  img.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openLightbox(img);
+    }
+  });
+});
+
+// Close by clicking the dark background or the X (but not the image itself)
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox || e.target.classList.contains('lightbox-close')) {
+    closeLightbox();
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+});
+
   /* ─── BADGE HOVER WIGGLE ─── */
   document.querySelectorAll('.badge').forEach(badge => {
     badge.addEventListener('mouseenter', () => {
