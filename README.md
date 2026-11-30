@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Mikala's Corner
+# Mikala's Homepage
 ### ✧･ﾟ: *✧･ﾟ:* A little corner of the internet, all about me ♡ *:･ﾟ✧*:･ﾟ
 
 <br/>
@@ -11,7 +11,7 @@
 A personal portfolio inspired by the nostalgic charm of
 1990s GeoCities homepages and early internet culture.
 
-[Visit My Website](https://mikalaromero.github.io/mikalaromero/)
+**[Visit My Portfolio](https://mikalaromero.github.io/mikalaromero/)**
 
 </div>
 
@@ -61,20 +61,15 @@ and interactive game mechanics.
 ## Website Features
 
 - Nostalgic 90s GeoCities-inspired design
-- Pixel-art decorations and retro graphics
-- Personal introduction and project showcase
-- Creative gallery
+- Pixel-art gifs and retro graphics
+- Hover and on-click effects
+- Project showcase & art gallery
 - Navigation and contact information
 - Responsive layout
 
 
-## Live Website
 
-Visit my portfolio:
-
-**[Mikala's Portfolio](https://mikalaromero.github.io/mikalaromero/)**
-
-##Connect With Me
+## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/mikala-romero-a73522366/
 
