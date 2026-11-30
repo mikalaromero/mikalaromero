@@ -11,7 +11,7 @@
 A personal portfolio inspired by the nostalgic charm of
 1990s GeoCities homepages and early internet culture.
 
-[Visit My Website](YOUR-GITHUB-PAGES-URL) ·
+[Visit My Website](https://mikalaromero.github.io/mikalaromero/)
 
 </div>
 
@@ -76,7 +76,7 @@ Visit my portfolio:
 
 ##Connect With Me
 
-- LinkedIn:https://www.linkedin.com/in/mikala-romero-a73522366/
+- LinkedIn: https://www.linkedin.com/in/mikala-romero-a73522366/
 
 ---
 
