@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm Run | Mikala Romero's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .case-study {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+
+        .case-hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .case-hero img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border: 4px solid var(--pink-border);
+            box-shadow: 5px 5px 0 var(--plum);
+        }
+
+        .case-hero h1 {
+            margin: 25px 0 10px;
+        }
+
+        .case-meta {
+            color: var(--plum);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .case-section {
+            margin: 35px 0;
+            padding: 25px;
+            background: var(--cream);
+            border: 2px solid var(--pink-border);
+            box-shadow: 4px 4px 0 var(--lavender);
+        }
+
+        .case-section h2 {
+            color: var(--plum);
+            border-bottom: 2px dashed var(--pink-border);
+            padding-bottom: 10px;
+        }
+
+        .case-section h3 {
+            color: var(--plum);
+            margin-top: 25px;
+        }
+
+        .case-image {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 20px auto;
+            border: 3px solid var(--pink-border);
+        }
+
+        .contribution-list {
+            padding-left: 22px;
+            line-height: 1.8;
+        }
+
+        .case-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin: 20px 0;
+        }
+
+        .case-tags span {
+            background: var(--lavender);
+            color: var(--plum);
+            border: 1px solid var(--pink-border);
+            padding: 6px 12px;
+            font-size: 0.85rem;
+        }
+
+        .case-links {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .case-links a {
+            display: inline-block;
+            margin: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .case-study {
+                padding: 12px;
+            }
+
+            .case-section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="case-study">
+
+        <div class="case-hero">
+            <p>✿ GAME DEVELOPMENT PROJECT ✿</p>
+
+            <h1>Rhythm Run</h1>
+
+            <p class="case-meta">
+                Unity · C# · 2D Platformer · Team Project
+            </p>
+
+            <img src="images/RhythmRun.png"
+                 alt="Rhythm Run game project thumbnail">
+
+            <div class="case-tags">
+                <span>Unity</span>
+                <span>C#</span>
+                <span>Game Development</span>
+                <span>Level Design</span>
+                <span>Audio Systems</span>
+            </div>
+        </div>
+
+        <section class="case-section">
+            <h2>✦ About the Game</h2>
+
+            <p>
+                Rhythm Run is a 2D music-inspired platformer that follows
+                a rockstar traveling around the world on tour. However,
+                the concerts don't go as planned: an alien invasion has
+                taken over the venues!
+            </p>
+
+            <p>
+                Players navigate through different locations, overcoming
+                obstacles, collecting items, and fighting off aliens.
+                Each level represents a different country, with its own
+                environment and musical identity. Players must reach
+                the portal at the end of each stage to continue their
+                world tour.
+            </p>
+
+            <p>
+                Our team combined ideas from previous projects to create
+                a platformer that incorporated music, exploration, and
+                interactive gameplay.
+            </p>
+        </section>
+
+        <section class="case-section">
+            <h2>✦ My Contributions</h2>
+
+            <p>
+                I primarily focused on level development and audio
+                functionality. Each team member was responsible for
+                designing a stage, and I was responsible for the
+                New York level. I also worked on systems that helped
+                connect the game's environments, music, and gameplay.
+            </p>
+
+            <h3>01. Level Design & Environment Development</h3>
+
+            <ul class="contribution-list">
+                <li>
+                    Designed the New York stage and developed its
+                    environment.
+                </li>
+                <li>
+                    Imported and incorporated Unity assets for
+                    platforms and environmental obstacles, including
+                    spikes.
+                </li>
+                <li>
+                    Created backgrounds and helped establish the
+                    visual identity of the level.
+                </li>
+                <li>
+                    Worked on collectible placement and interactions
+                    throughout the stages.
+                </li>
+            </ul>
+
+            <h3>02. Audio Management</h3>
+
+            <ul class="contribution-list">
+                <li>
+                    Created an Audio Manager game object to organize
+                    the game's audio functionality.
+                </li>
+                <li>
+                    Configured background music to play when each
+                    level begins.
+                </li>
+                <li>
+                    Selected music tracks that corresponded with
+                    each level's country and theme.
+                </li>
+                <li>
+                    Implemented collectible pickup audio, including
+                    randomized pitch variations to make repeated
+                    interactions feel less repetitive.
+                </li>
+            </ul>
+
+            <h3>03. Gameplay & Camera Functionality</h3>
+
+            <ul class="contribution-list">
+                <li>
+                    Implemented collectible interactions and triggers.
+                </li>
+                <li>
+                    Worked on triggers that transition the player
+                    between levels.
+                </li>
+                <li>
+                    Implemented a camera that follows the player
+                    throughout the level using Cinemachine.
+                </li>
+            </ul>
+        </section>
+
+        <section class="case-section">
+            <h2>✦ Development Process</h2>
+
+            <p>
+                One of the main challenges of this project was bringing
+                together the different gameplay and audio elements
+                while working within a shared Unity project.
+            </p>
+
+            <p>
+                I created an Audio Manager with references to the
+                music and sound effect audio sources. This allowed
+                background music to be configured for individual
+                levels and provided a foundation for additional
+                sound interactions.
+            </p>
+
+            <p>
+                I also experimented with making collectible pickups
+                more engaging by adding audio feedback and randomized
+                pitch. This helped reinforce the connection between
+                player actions and the game's musical theme.
+            </p>
+
+            <p>
+                On the level-design side, I worked with Unity assets
+                to build the New York environment, including its
+                platforms and obstacles. I also implemented camera
+                functionality to follow the player as they moved
+                through the stage.
+            </p>
+
+            <!-- Optional: Add your actual Unity screenshots here. -->
+            <!-- Example:
+            <img class="case-image"
+                 src="images/RhythmRun-Unity.png"
+                 alt="Rhythm Run level in the Unity editor">
+            -->
+        </section>
+
+        <section class="case-section">
+            <h2>✦ Challenges & Reflection</h2>
+
+            <p>
+                One of the biggest challenges was balancing the
+                project's original creative ideas with the time
+                available for implementation. Our team originally
+                envisioned additional character animations, unique
+                outfits, and musical weapons that would correspond
+                with each country's theme.
+            </p>
+
+            <p>
+                However, creating and integrating these features
+                required more development time than we had available.
+                We also encountered challenges with implementing
+                certain level transitions in our shared project.
+            </p>
+
+            <p>
+                Feedback on the project highlighted the importance
+                of increasing player interaction with audio. While
+                we had made progress through background music and
+                collectible sound effects, I recognized that there
+                were still opportunities to make audio a more
+                integrated part of the gameplay experience.
+            </p>
+
+            <p>
+                Overall, this project helped me become more
+                comfortable working in Unity, developing 2D game
+                environments, and implementing gameplay and audio
+                functionality. It also gave me a better understanding
+                of how different systems work together to create
+                an immersive player experience.
+            </p>
+        </section>
+
+        <section class="case-section">
+            <h2>✦ Tools & Technologies</h2>
+
+            <div class="case-tags">
+                <span>Unity</span>
+                <span>C#</span>
+                <span>Cinemachine</span>
+                <span>Unity Audio</span>
+                <span>2D Level Design</span>
+                <span>Game Physics & Triggers</span>
+            </div>
+        </section>
+
+        <div class="case-links">
+            <!-- Replace # with your team's actual repository URL -->
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                View Project Repository ↗
+            </a>
+
+            <br>
+
+            <a href="index.html#projects">
+                ← Back to My Projects
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>

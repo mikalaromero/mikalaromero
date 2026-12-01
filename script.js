@@ -241,48 +241,5 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.toggle('nav-active', link.getAttribute('href') === `#${current}`);
     });
   });
-  /* ═══════ ARTWORK LIGHTBOX ═══════ */
-
-const lightbox = document.getElementById('art-lightbox');
-const lightboxImage = document.getElementById('lightbox-image');
-const lightboxCaption = document.getElementById('lightbox-caption');
-const closeLightbox = document.getElementById('lightbox-close');
-
-document.querySelectorAll('.gallery-placeholder img').forEach(img => {
-  img.addEventListener('click', () => {
-    lightboxImage.src = img.src;
-    lightboxImage.alt = img.alt || 'Enlarged artwork';
-
-    const caption = img.closest('.scrapbook-item')
-      .querySelector('.scrapbook-caption');
-
-    lightboxCaption.textContent = caption.textContent;
-
-    lightbox.classList.add('active');
-    lightbox.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  });
-});
-
-function closeArtLightbox() {
-  lightbox.classList.remove('active');
-  lightbox.setAttribute('aria-hidden', 'true');
-  lightboxImage.src = '';
-  document.body.style.overflow = '';
-}
-
-closeLightbox.addEventListener('click', closeArtLightbox);
-
-lightbox.addEventListener('click', (e) => {
-  if (e.target === lightbox) {
-    closeArtLightbox();
-  }
-});
-
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && lightbox.classList.contains('active')) {
-    closeArtLightbox();
-  }
-});
 
 });
